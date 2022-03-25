@@ -1,5 +1,5 @@
 ## What is this?
-This is the public release of several of TacoNBanana's roleplaying scripts that are no longer in active use or development.
+This is the public release of several of [TacoNBanana](https://www.taconbanana.com/)'s roleplaying scripts that are no longer in active use or development.
 
 ## Why is this?
 To keep a long story short I'm no longer interested in developing for TnB for a number of reasons and would rather see my older work be open sourced than having it sit in limbo for eternity.
@@ -8,4 +8,4 @@ To keep a long story short I'm no longer interested in developing for TnB for a 
 No, this release has been done with permission of the community owner.
 
 ## Contact info
-For questions/discussions about the overall design of the gamemode you can contact TankNut#2086 on discord. **DO NOT** contact me about commissions or tech support, I'm not interested.
+For questions/discussions about the overall design of the gamemode you can contact TankNut#2086 on discord. **DO NOT** contact me about commissions or tech support, you're on your own there.
