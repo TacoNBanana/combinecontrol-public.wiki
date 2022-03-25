@@ -1,3 +1,5 @@
+If you're looking for proper documentation you're not going to find it here. The vast majority of code was never properly documented or even commented.
+
 ## What is this?
 This is the public release of several of [TacoNBanana](https://www.taconbanana.com/)'s roleplaying scripts that are no longer in active use or development.
 
