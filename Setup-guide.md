@@ -1,5 +1,3 @@
-# Setup guide
-
 Requires [gmsv_mysqloo](https://github.com/FredyH/MySQLOO).
 
 ## Shared config
