@@ -1,5 +1,3 @@
-# Frequently asked questions
-
 Don't see your question? Contact TankNut#2086 and I'll add it to the list.
 
 ---
