@@ -7,5 +7,8 @@ To keep a long story short I'm no longer interested in developing for TnB for a 
 ## Is this a leak?
 No, this release has been done with permission of the community owner.
 
+## Contributing
+This repository is a snapshot and not under active development. Pull requests will not be looked at and any bugs present are yours to fix.
+
 ## Contact info
 For questions/discussions about the overall design of the gamemode you can contact TankNut#2086 on discord. **DO NOT** contact me about commissions or tech support, you're on your own there.
