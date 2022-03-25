@@ -5,7 +5,7 @@ Don't see your question? Contact TankNut#2086 and I'll add it to the list.
 ### Can I use this script for my own server?
 It's MIT licensed so I can't stop you from doing anything, that being said I don't actually recommend it. Here's why:
 
-Combinecontrol (and by extension these scripts) isn't designed to be modular in the way that other scripts like Clockwork, Nutscript or Helix are, there's no plug-and-play system for modules and the code is all over the place. This system worked for TnB because there was only ever one person that was actively working on the script and that person knew it in and out.
+Combinecontrol (and by extension these scripts) isn't designed to be modular in the way that other scripts like Clockwork, Nutscript or Helix are, there's no plug-and-play system for modules and the code is all over the place. This system worked for TnB because I was the only person that was actively working on the script and know everything inside and out.
 
 There's also next to no code comments which I'm sure is going to infuriate anyone trying to figure out how it all works.
 
