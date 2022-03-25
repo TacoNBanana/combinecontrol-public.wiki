@@ -1,1 +1,11 @@
-Welcome to the combinecontrol-public wiki!
+## What is this?
+This is the public release of several of TacoNBanana's roleplaying scripts that are no longer in active use or development.
+
+## Why is this?
+To keep a long story short I'm no longer interested in developing for TnB for a number of reasons and would rather see some of my older work be open sourced than having it sit in limbo for eternity.
+
+## Is this a leak?
+No, this release has been done with the express permission of the owner, Gangleider.
+
+## Contact info
+For questions/discussions about the overall design of the gamemode you can contact TankNut#2086 on discord. **DO NOT** contact me about commissions or tech support, I'm not interested.
