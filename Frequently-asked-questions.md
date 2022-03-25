@@ -20,3 +20,8 @@ Because of the somewhat disorganized nature of development on these gamemodes th
 
 ### HL2RP?
 Not included because large sections of that script were worked on by others before me and they would prefer to keep it private.
+
+---
+
+### Why is the commit history not included?
+Between all of the different scripts you're looking at multiple thousands of commits over the span of years, these commits weren't written with the idea of being made public and I'm not about to spend a week going through everything to see if we maybe left some database credentials in there at some point.
