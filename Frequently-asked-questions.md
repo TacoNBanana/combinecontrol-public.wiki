@@ -7,7 +7,7 @@ There are also next to no comments in the code on top of the lack of documentati
 
 ---
 
-### Where's the content? (Models, materials, ect.)
+### Where's the content? (Models, materials, etc.)
 Most of the content is available on [Dave Brown's](https://steamcommunity.com/id/davebrown/myworkshopfiles/) workshop. As to which specific addons are required...you will need to figure that out yourself. It's probably best to start fresh with your own content pack.
 
 ---
