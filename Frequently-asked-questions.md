@@ -1,27 +1,21 @@
-Don't see your question? Contact TankNut#2086 and I'll add it to the list.
-
----
-
 ### Can I use this script for my own server?
-It's MIT licensed so we can't stop you from doing anything, that being said we don't actually recommend it. Here's why:
+**Yes.** It's MIT licensed, so we won't stop you from doing it. That being said, we don't actually recommend it. Here's why:
 
-Combinecontrol (and by extension these scripts) isn't designed to be modular in the way that other scripts like Clockwork, Nutscript or Helix are, there's no plug-and-play system for modules and the code is all over the place. This system worked for TnB because there was only one person that was actively working on the script and knew the internals inside and out.
+Combinecontrol (and by extension these scripts) isn't designed to be modular in the way that other scripts like Clockwork, Nutscript or Helix are, there's no plug-and-play system for modules and the code is all over the place. This system worked sufficiently for us at the time, because the gamemode was usually in the hands of no more than one or two developers at a time who were fairly familiar with the internals.
 
-There's also next to no code comments which is probably going to infuriate anyone trying to figure out how it all works.
-
-Our best recommendation is that you cherry pick the features you want and port them to some other gamemode, you'll do your sanity a favor.
+There are also next to no comments in the code on top of the lack of documentation, which is likely going to make trying to figure out how it all works a frustrating experience.
 
 ---
 
 ### Where's the content? (Models, materials, ect.)
-Because of the somewhat disorganized nature of development on these gamemodes the content packs for them are all over the place so good luck.
+Most of the content is available on [Dave Brown's](https://steamcommunity.com/id/davebrown/myworkshopfiles/) workshop. As to which specific addons are required...you will need to figure that out yourself. It's probably best to start fresh with your own content pack.
 
 ---
 
 ### HL2RP?
-Not included because large sections of that script were worked on by previous contributors that would prefer to keep their work private.
+Not included, because large sections of that script were worked on by previous contributors that would prefer to keep their work private.
 
 ---
 
 ### Why is the commit history not included?
-Between all of the different scripts you're looking at multiple thousands of commits over the span of years, these commits weren't written with the idea of being made public and we're not going to spend an absurd amount of time going through everything to see if we maybe left some database credentials in there at some point.
+Between all of the different scripts you're looking at multiple thousands of commits over the span of years, these commits weren't written with the idea of being made public. We're weren't going to spend an absurd amount of time sifting through them to make sure there was no sensitive information to find.
